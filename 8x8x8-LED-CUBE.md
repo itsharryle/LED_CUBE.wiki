@@ -1,5 +1,3 @@
-# WELCOME TO THE WIKI PAGE FOR LED CUBE
-
 ## DIRECTORY
 **CUBE** - This folder contains the Arduino file (Cube.ino). Both the folder and the file must be downloaded for the Arduino IDE to open. This is a requirement by the Arduino IDE. You can also create a folder when attempting to open the Cube.ino file by itself.
 
